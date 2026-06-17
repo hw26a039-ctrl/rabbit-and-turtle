@@ -1,0 +1,6 @@
+{
+  "name": "うさぎとかめ 障害物大レース",
+  "description": "うさぎとかめの戦いをテーマにした2Dアクションレースゲーム。異なるスキルを駆使してゴールを目指そう！",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
